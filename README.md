@@ -1,14 +1,21 @@
 <div align="center">
-  <a href="assets/hero-music-systems.png"><img src="assets/hero-music-systems.gif" width="100%" alt="Sir Davi: recording artist and producer, creative systems designer. Original studio-inspired arrangement, layered synthetic audio, and keyframed automation. Music practice and systems thinking expressed through one shared timing structure, without literal connectors." /></a>
+  <a href="#featured-public-work"><img src="assets/retro-profile.svg" width="100%" alt="Sir Davi — digital architect, recording artist and producer. Original CRT-inspired portfolio display with systems, research, sound and visuals panels." /></a>
   <p><strong>Digital architect · Recording artist · Music producer · Creative technologist</strong></p>
   <p><sub>“I code sometimes…”</sub></p>
+  <p><code>PORTFOLIO DIRECTORY</code></p>
   <p>
-    <a href="#public-previews">Previews</a> ·
-    <a href="#featured-public-work">Public work</a> ·
-    <a href="#open-source">Open source</a> ·
-    <a href="#public-activity">Activity</a> ·
-    <a href="#learn-in-public">Lessons</a>
+    <a href="#about">01 / About</a> ·
+    <a href="#where-i-focus">02 / Disciplines</a> ·
+    <a href="#public-previews">03 / Previews</a> ·
+    <a href="#featured-public-work">04 / Public work</a>
   </p>
+  <p>
+    <a href="#open-source">05 / Open source</a> ·
+    <a href="#public-activity">06 / Activity</a> ·
+    <a href="#learn-in-public">07 / Lessons</a> ·
+    <a href="#working-method">08 / Method</a>
+  </p>
+  <p><sub>Original CRT-inspired vector design; illustrative signal, not live telemetry. <a href="assets/hero-music-systems.gif">Earlier animated artwork</a> · <a href="assets/hero-music-systems.png">Still</a></sub></p>
 </div>
 
 ## About

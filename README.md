@@ -1,6 +1,6 @@
 <div align="center">
   <a href="assets/hero-music-systems.png"><img src="assets/hero-music-systems.gif" width="100%" alt="Sir Davi: recording artist and producer, creative systems designer. Original studio-inspired arrangement, layered synthetic audio, and keyframed automation. Music practice and systems thinking expressed through one shared timing structure, without literal connectors." /></a>
-  <p><strong>Recording artist and music producer. Creative technologist and systems designer.</strong></p>
+  <p><strong>Digital architect · Recording artist · Music producer · Creative technologist</strong></p>
   <p><sub>“I code sometimes…”</sub></p>
   <p>
     <a href="#public-previews">Previews</a> ·
@@ -13,9 +13,11 @@
 
 ## About
 
-I'm **Sir Davi**, a recording artist, music producer, writer, and multimedia creator. Music production is the foundation of how I build things, not a past life I abandoned to become a programmer. In recording and production, the job is to turn an idea into a complete, coherent experience: writing, arrangement, vocal performance, recording, editing, mixing, visuals, and release preparation.
+I'm **Sir Davi**, a digital architect, recording artist, music producer, writer, and multimedia creator. Music production is the foundation of how I build things, not a past life I abandoned to become a programmer. In recording and production, the job is to turn an idea into a complete, coherent experience: writing, arrangement, vocal performance, recording, editing, mixing, visuals, and release preparation.
 
 That work led naturally into **systems architecture, interactive graphics, tools, simulations, and agent-assisted research**. A good production session and a well-designed technical system have more in common than their interfaces suggest. Both depend on coordinated components, timing, signal flow, iterative listening or testing, and a result that works as a whole.
+
+I approach technical work through systems, diagrams, dependencies, and experiments before syntax. I connect software, local AI, interactive media, and research into workflows that can be understood, tested, and reused. I prefer local-first tools, clear interfaces, version-controlled source, and reproducible evidence.
 
 I work across FL Studio, Adobe creative applications, video and graphic production, software interfaces, integration, and experiments. Code is a useful instrument, but the primary question remains: **What should this do, and what makes the experience work?**
 
@@ -34,10 +36,12 @@ The public demonstrations below show small pieces of that transition. Their code
 
 | Area | What I'm exploring |
 | :-- | :-- |
-| **Software & systems** | CLI tooling, integrations, desktop/web applications, reliable test and release workflows |
-| **Graphics & interactivity** | Shaders, simulation, game technology, real-time rendering, interface animation |
-| **Agents & research** | Model tooling, agent workflows, repeatable experiments and applied systems research |
-| **Media & production** | Rap/hip-hop, recording, video production, editing, visual storytelling, creative tooling |
+| **Software & systems** | Systems architecture, CLI tooling, desktop/web applications, typed interfaces, integration and lifecycle design |
+| **Local AI & agent workflows** | Local model evaluation, tool interfaces, orchestration, resource-aware execution and evidence handoffs |
+| **Graphics & interactivity** | Procedural graphics, shaders, simulation, game technology, real-time rendering and interface animation |
+| **Research & engineering** | Experimental design, reverse-engineering methodology, independent controls, reproducible tests and technical education |
+| **Media & production** | Rap/hip-hop, recording, audio signal flow, video editing, visual storytelling and creative tooling |
+| **Developer experience** | Git-based collaboration, regression testing, CI, packaging, provenance and release gates |
 
 ## Public previews
 
@@ -106,6 +110,8 @@ A submitted pull request is not the same as a merged contribution.
 **Understand → design → practice → validate → explain.**
 
 I care about clean boundaries, honest release status, reusable tools, and understanding *why* a solution works.
+
+My approach is to define the system and its interfaces, isolate the smallest useful experiment, test assumptions against evidence, and preserve what works as reusable source. I distinguish source tests from native behavior, installation, deployment and owner acceptance. A prototype is not a finished product, and an automated result is not a substitute for human judgment.
 
 ---
 

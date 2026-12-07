@@ -13,10 +13,26 @@
     <a href="#open-source">05 / Open source</a> ·
     <a href="#public-activity">06 / Activity</a> ·
     <a href="#learn-in-public">07 / Lessons</a> ·
-    <a href="#working-method">08 / Method</a>
+    <a href="#working-method">08 / Method</a> ·
+    <a href="#profile-revision-history">09 / Revisions</a>
   </p>
   <p><sub>Original CRT-inspired vector design; illustrative signal, not live telemetry. <a href="assets/hero-music-systems.gif">Earlier animated artwork</a> · <a href="assets/hero-music-systems.png">Still</a></sub></p>
 </div>
+
+## Profile revision history
+
+[**Browse the visual archive**](docs/profile-history.md) · [Live README history](https://github.com/ihatesirdavi/ihatesirdavi/commits/main/README.md)
+
+Every major profile design is preserved at its original Git revision. The gallery records the progression from the first systems banner through the music studio studies to the current CRT design; the live commit history updates automatically.
+
+<details>
+<summary>Previous design — studio systems editorial</summary>
+
+<img src="assets/hero-music-systems.gif" width="100%" alt="Previous music-to-systems profile banner; original animated studio artwork" />
+
+[Still image](assets/hero-music-systems.png) · [Historical profile](https://github.com/ihatesirdavi/ihatesirdavi/blob/52630f31400ca2d1bf21ef396db79d3209a09c79/README.md)
+
+</details>
 
 ## About
 
